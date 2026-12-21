@@ -1,0 +1,91 @@
+feature,method,group,lower_bound,upper_bound
+Field Width,Original,1,0.0,10.0
+Field Width,Original,2,10.0,20.0
+Field Width,Original,3,20.0,30.0
+Field Width,Original,4,30.0,40.0
+Field Width,Original,5,40.0,60.0
+Field Width,Original,6,60.0,80.0
+Field Width,Original,7,80.0,120.0
+Field Width,Original,8,120.0,inf
+Field Width,5 Quantiles,1,-inf,20.244510648219084
+Field Width,5 Quantiles,2,20.244510648219084,36.24950355586585
+Field Width,5 Quantiles,3,36.24950355586585,64.51405732378011
+Field Width,5 Quantiles,4,64.51405732378011,119.18039792644306
+Field Width,5 Quantiles,5,119.18039792644306,inf
+Field Width,8 Quantiles,1,-inf,14.60047699708004
+Field Width,8 Quantiles,2,14.60047699708004,23.92659853630427
+Field Width,8 Quantiles,3,23.92659853630427,34.080762454937485
+Field Width,8 Quantiles,4,34.080762454937485,48.069164470418116
+Field Width,8 Quantiles,5,48.069164470418116,69.89972210189605
+Field Width,8 Quantiles,6,69.89972210189605,101.40045128131058
+Field Width,8 Quantiles,7,101.40045128131058,154.54639374579165
+Field Width,8 Quantiles,8,154.54639374579165,inf
+Field Width,9 Quantiles,1,-inf,13.09440815073244
+Field Width,9 Quantiles,2,13.09440815073244,21.584611380668456
+Field Width,9 Quantiles,3,21.584611380668456,30.043336904020176
+Field Width,9 Quantiles,4,30.043336904020176,41.58117917648572
+Field Width,9 Quantiles,5,41.58117917648572,56.61021998543438
+Field Width,9 Quantiles,6,56.61021998543438,79.05025239152421
+Field Width,9 Quantiles,7,79.05025239152421,110.99251115350047
+Field Width,9 Quantiles,8,110.99251115350047,162.6763947783588
+Field Width,9 Quantiles,9,162.6763947783588,inf
+Perimeter-to-Area Ratio,Original,1,0.0,0.05
+Perimeter-to-Area Ratio,Original,2,0.05,0.1
+Perimeter-to-Area Ratio,Original,3,0.1,0.15
+Perimeter-to-Area Ratio,Original,4,0.15,0.2
+Perimeter-to-Area Ratio,Original,5,0.2,0.3
+Perimeter-to-Area Ratio,Original,6,0.3,0.4
+Perimeter-to-Area Ratio,Original,7,0.4,0.6
+Perimeter-to-Area Ratio,Original,8,0.6,inf
+Perimeter-to-Area Ratio,5 Quantiles,1,-inf,0.04415527903490614
+Perimeter-to-Area Ratio,5 Quantiles,2,0.04415527903490614,0.0744247045624069
+Perimeter-to-Area Ratio,5 Quantiles,3,0.0744247045624069,0.12405420159713207
+Perimeter-to-Area Ratio,5 Quantiles,4,0.12405420159713207,0.23795227310561384
+Perimeter-to-Area Ratio,5 Quantiles,5,0.23795227310561384,inf
+Perimeter-to-Area Ratio,8 Quantiles,1,-inf,0.03532106439158425
+Perimeter-to-Area Ratio,8 Quantiles,2,0.03532106439158425,0.05081621160549246
+Perimeter-to-Area Ratio,8 Quantiles,3,0.05081621160549246,0.06993246178675137
+Perimeter-to-Area Ratio,8 Quantiles,4,0.06993246178675137,0.09630234206642675
+Perimeter-to-Area Ratio,8 Quantiles,5,0.09630234206642675,0.1321034567286452
+Perimeter-to-Area Ratio,8 Quantiles,6,0.1321034567286452,0.19398339347714563
+Perimeter-to-Area Ratio,8 Quantiles,7,0.19398339347714563,0.3390554091689174
+Perimeter-to-Area Ratio,8 Quantiles,8,0.3390554091689174,inf
+Perimeter-to-Area Ratio,9 Quantiles,1,-inf,0.03376191007966377
+Perimeter-to-Area Ratio,9 Quantiles,2,0.03376191007966377,0.04720647182023638
+Perimeter-to-Area Ratio,9 Quantiles,3,0.04720647182023638,0.06321250027469034
+Perimeter-to-Area Ratio,9 Quantiles,4,0.06321250027469034,0.08373799127755895
+Perimeter-to-Area Ratio,9 Quantiles,5,0.08373799127755895,0.11058058635563828
+Perimeter-to-Area Ratio,9 Quantiles,6,0.11058058635563828,0.14862757604411403
+Perimeter-to-Area Ratio,9 Quantiles,7,0.14862757604411403,0.21591718178146588
+Perimeter-to-Area Ratio,9 Quantiles,8,0.21591718178146588,0.36680782138674717
+Perimeter-to-Area Ratio,9 Quantiles,9,0.36680782138674717,inf
+Field Area,Original,1,0.0,0.05
+Field Area,Original,2,0.05,0.1
+Field Area,Original,3,0.1,0.25
+Field Area,Original,4,0.25,0.5
+Field Area,Original,5,0.5,1.0
+Field Area,Original,6,1.0,2.0
+Field Area,Original,7,2.0,5.0
+Field Area,Original,8,5.0,inf
+Field Area,5 Quantiles,1,-inf,0.09498693972954413
+Field Area,5 Quantiles,2,0.09498693972954413,0.31682156227206293
+Field Area,5 Quantiles,3,0.31682156227206293,0.7399506282425169
+Field Area,5 Quantiles,4,0.7399506282425169,1.8847412530898866
+Field Area,5 Quantiles,5,1.8847412530898866,inf
+Field Area,8 Quantiles,1,-inf,0.04250457210436928
+Field Area,8 Quantiles,2,0.04250457210436928,0.1430052820276644
+Field Area,8 Quantiles,3,0.1430052820276644,0.2823193491877473
+Field Area,8 Quantiles,4,0.2823193491877473,0.4821164895373754
+Field Area,8 Quantiles,5,0.4821164895373754,0.8193778461172807
+Field Area,8 Quantiles,6,0.8193778461172807,1.4501498189911448
+Field Area,8 Quantiles,7,1.4501498189911448,2.8655116069122077
+Field Area,8 Quantiles,8,2.8655116069122077,inf
+Field Area,9 Quantiles,1,-inf,0.035289912602609046
+Field Area,9 Quantiles,2,0.035289912602609046,0.11694518187307835
+Field Area,9 Quantiles,3,0.11694518187307835,0.23041005912266402
+Field Area,9 Quantiles,4,0.23041005912266402,0.3856195673878516
+Field Area,9 Quantiles,5,0.3856195673878516,0.6133277567591822
+Field Area,9 Quantiles,6,0.6133277567591822,0.9846900417371167
+Field Area,9 Quantiles,7,0.9846900417371167,1.6780506617790325
+Field Area,9 Quantiles,8,1.6780506617790325,3.140395075881508
+Field Area,9 Quantiles,9,3.140395075881508,inf
